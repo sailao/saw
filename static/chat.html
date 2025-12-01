@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>BurmeseLanguageModel — Chat UI</title>
+  <link rel="stylesheet" href="/static/chat.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>BurmeseLanguageModel</h1>
+      <p class="subtitle">Simple browser chat UI (connects to <code>/chat</code>)</p>
+    </header>
+
+    <main id="chat-area">
+      <div id="messages" class="messages"></div>
+    </main>
+
+    <section class="controls">
+      <input id="systemPrompt" placeholder="System prompt (optional)" />
+      <div class="input-row">
+        <input id="messageInput" placeholder="Type your message..." autocomplete="off" />
+        <button id="sendBtn">Send</button>
+      </div>
+      <div class="buttons">
+        <button id="resetBtn" class="secondary">Reset Conversation</button>
+        <button id="newConvBtn" class="secondary">New Conversation</button>
+        <label class="host">Server: <input id="serverUrl" value="http://127.0.0.1:5000" /></label>
+      </div>
+    </section>
+
+    <footer>
+      <small>Open-source minimal chat UI — messages are stored in-memory on the server.</small>
+    </footer>
+  </div>
+
+  <script src="/static/chat.js"></script>
+</body>
+</html>

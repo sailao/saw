@@ -1,0 +1,494 @@
+[
+    {
+        "messages": [
+            {
+                "role": "user",
+                "content": "What is 1 + 1"
+            },
+            {
+                "role": "assistant",
+                "content": "2"
+            }
+        ]
+    },
+    {
+        "messages": [
+            {
+                "role": "user",
+                "content": "What is 7 + 5"
+            },
+            {
+                "role": "assistant",
+                "content": "12"
+            }
+        ]
+    },
+    {
+        "messages": [
+            {
+                "role": "user",
+                "content": "What is 20 + 35"
+            },
+            {
+                "role": "assistant",
+                "content": "55"
+            }
+        ]
+    },
+    {
+        "messages": [
+            {
+                "role": "user",
+                "content": "What is one plus one"
+            },
+            {
+                "role": "assistant",
+                "content": "2"
+            }
+        ]
+    },
+    {
+        "messages": [
+            {
+                "role": "user",
+                "content": "Compute 13 + 9"
+            },
+            {
+                "role": "assistant",
+                "content": "22"
+            }
+        ]
+    },
+    {
+        "messages": [
+            {
+                "role": "user",
+                "content": "4 + 6 = ?"
+            },
+            {
+                "role": "assistant",
+                "content": "10"
+            }
+        ]
+    },
+    {
+        "messages": [
+            {
+                "role": "user",
+                "content": "What is 10 - 4"
+            },
+            {
+                "role": "assistant",
+                "content": "6"
+            }
+        ]
+    },
+    {
+        "messages": [
+            {
+                "role": "user",
+                "content": "What is 3 - 7"
+            },
+            {
+                "role": "assistant",
+                "content": "-4"
+            }
+        ]
+    },
+    {
+        "messages": [
+            {
+                "role": "user",
+                "content": "Compute 100 - 45"
+            },
+            {
+                "role": "assistant",
+                "content": "55"
+            }
+        ]
+    },
+    {
+        "messages": [
+            {
+                "role": "user",
+                "content": "9 minus 2 = ?"
+            },
+            {
+                "role": "assistant",
+                "content": "7"
+            }
+        ]
+    },
+    {
+        "messages": [
+            {
+                "role": "user",
+                "content": "What is twenty minus five"
+            },
+            {
+                "role": "assistant",
+                "content": "15"
+            }
+        ]
+    },
+    {
+        "messages": [
+            {
+                "role": "user",
+                "content": "What is 6 × 7"
+            },
+            {
+                "role": "assistant",
+                "content": "42"
+            }
+        ]
+    },
+    {
+        "messages": [
+            {
+                "role": "user",
+                "content": "Compute 8 * 12"
+            },
+            {
+                "role": "assistant",
+                "content": "96"
+            }
+        ]
+    },
+    {
+        "messages": [
+            {
+                "role": "user",
+                "content": "What is 3 multiplied by 4"
+            },
+            {
+                "role": "assistant",
+                "content": "12"
+            }
+        ]
+    },
+    {
+        "messages": [
+            {
+                "role": "user",
+                "content": "5 × 0 = ?"
+            },
+            {
+                "role": "assistant",
+                "content": "0"
+            }
+        ]
+    },
+    {
+        "messages": [
+            {
+                "role": "user",
+                "content": "What is 0 * 123"
+            },
+            {
+                "role": "assistant",
+                "content": "0"
+            }
+        ]
+    },
+    {
+        "messages": [
+            {
+                "role": "user",
+                "content": "What is 12 ÷ 4"
+            },
+            {
+                "role": "assistant",
+                "content": "3"
+            }
+        ]
+    },
+    {
+        "messages": [
+            {
+                "role": "user",
+                "content": "What is 7 / 2"
+            },
+            {
+                "role": "assistant",
+                "content": "3.5"
+            }
+        ]
+    },
+    {
+        "messages": [
+            {
+                "role": "user",
+                "content": "Compute 10 ÷ 3 (rounded)"
+            },
+            {
+                "role": "assistant",
+                "content": "3.3333333333333335"
+            }
+        ]
+    },
+    {
+        "messages": [
+            {
+                "role": "user",
+                "content": "9 divided by 3 = ?"
+            },
+            {
+                "role": "assistant",
+                "content": "3"
+            }
+        ]
+    },
+    {
+        "messages": [
+            {
+                "role": "user",
+                "content": "What is 5 divided by 0.5"
+            },
+            {
+                "role": "assistant",
+                "content": "10"
+            }
+        ]
+    },
+    {
+        "messages": [
+            {
+                "role": "user",
+                "content": "What is 17 % 5"
+            },
+            {
+                "role": "assistant",
+                "content": "2"
+            }
+        ]
+    },
+    {
+        "messages": [
+            {
+                "role": "user",
+                "content": "Compute 10 % 3"
+            },
+            {
+                "role": "assistant",
+                "content": "1"
+            }
+        ]
+    },
+    {
+        "messages": [
+            {
+                "role": "user",
+                "content": "What is 20 mod 6"
+            },
+            {
+                "role": "assistant",
+                "content": "2"
+            }
+        ]
+    },
+    {
+        "messages": [
+            {
+                "role": "user",
+                "content": "8 modulo 4 = ?"
+            },
+            {
+                "role": "assistant",
+                "content": "0"
+            }
+        ]
+    },
+    {
+        "messages": [
+            {
+                "role": "user",
+                "content": "What is -3 + 7"
+            },
+            {
+                "role": "assistant",
+                "content": "4"
+            }
+        ]
+    },
+    {
+        "messages": [
+            {
+                "role": "user",
+                "content": "What is -5 * 6"
+            },
+            {
+                "role": "assistant",
+                "content": "-30"
+            }
+        ]
+    },
+    {
+        "messages": [
+            {
+                "role": "user",
+                "content": "Compute -12 / 4"
+            },
+            {
+                "role": "assistant",
+                "content": "-3"
+            }
+        ]
+    },
+    {
+        "messages": [
+            {
+                "role": "user",
+                "content": "What is 0 + 0"
+            },
+            {
+                "role": "assistant",
+                "content": "0"
+            }
+        ]
+    },
+    {
+        "messages": [
+            {
+                "role": "user",
+                "content": "What is 1.5 + 2.25"
+            },
+            {
+                "role": "assistant",
+                "content": "3.75"
+            }
+        ]
+    },
+    {
+        "messages": [
+            {
+                "role": "user",
+                "content": "What is 2.5 * 4"
+            },
+            {
+                "role": "assistant",
+                "content": "10.0"
+            }
+        ]
+    },
+    {
+        "messages": [
+            {
+                "role": "user",
+                "content": "Compute 1000 + 2500"
+            },
+            {
+                "role": "assistant",
+                "content": "3500"
+            }
+        ]
+    },
+    {
+        "messages": [
+            {
+                "role": "user",
+                "content": "What is 999 - 1000"
+            },
+            {
+                "role": "assistant",
+                "content": "-1"
+            }
+        ]
+    },
+    {
+        "messages": [
+            {
+                "role": "user",
+                "content": "15 % 6 = ?"
+            },
+            {
+                "role": "assistant",
+                "content": "3"
+            }
+        ]
+    },
+    {
+        "messages": [
+            {
+                "role": "user",
+                "content": "What is 14 / 7"
+            },
+            {
+                "role": "assistant",
+                "content": "2"
+            }
+        ]
+    },
+    {
+        "messages": [
+            {
+                "role": "user",
+                "content": "What is 81 ÷ 9"
+            },
+            {
+                "role": "assistant",
+                "content": "9"
+            }
+        ]
+    },
+    {
+        "messages": [
+            {
+                "role": "user",
+                "content": "Compute 7 * 7"
+            },
+            {
+                "role": "assistant",
+                "content": "49"
+            }
+        ]
+    },
+    {
+        "messages": [
+            {
+                "role": "user",
+                "content": "What is 3 + 4 × 2  (assume standard operator precedence)"
+            },
+            {
+                "role": "assistant",
+                "content": "11"
+            }
+        ]
+    },
+    {
+        "messages": [
+            {
+                "role": "user",
+                "content": "Evaluate (3 + 4) × 2"
+            },
+            {
+                "role": "assistant",
+                "content": "14"
+            }
+        ]
+    },
+    {
+        "messages": [
+            {
+                "role": "user",
+                "content": "What is one hundred minus twenty-five"
+            },
+            {
+                "role": "assistant",
+                "content": "75"
+            }
+        ]
+    },
+    {
+        "messages": [
+            {
+                "role": "user",
+                "content": "What is 2 ^ 3  (if ^ denotes power)"
+            },
+            {
+                "role": "assistant",
+                "content": "8"
+            }
+        ]
+    }
+]

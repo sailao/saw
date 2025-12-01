@@ -1,0 +1,39 @@
+[
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "မင်္ဂလာပါ"
+      },
+      {
+        "role": "assistant",
+        "content": "မင်္ဂလာပါ။ ကျွန်တော် ဘယ်လို ကူညီပေးနိုင်မလဲ?"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "ပြည်ထောင်စု မြန်မာနိုင်ငံရဲ့ မြို့တော်က ဘာလဲ?"
+      },
+      {
+        "role": "assistant",
+        "content": "ပြည်ထောင်စု မြန်မာနိုင်ငံရဲ့ မြို့တော်က နေပြည်တော် ဖြစ်ပါတယ်။"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Python programming language ကို ဘယ်သူက တီထွင်ခဲ့တာလဲ?"
+      },
+      {
+        "role": "assistant",
+        "content": "Python programming language ကို Guido van Rossum က 1991 ခုနှစ်မှာ တီထွင်ခဲ့ပါတယ်။"
+      }
+    ]
+  }
+]
+
